@@ -1,0 +1,25 @@
+{
+  "name": "abhijith",
+  "version": "1.0.1",
+  "description": "A personal CLI introduction for Abhijith Jinnu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cli",
+    "resume",
+    "portfolio",
+    "abhijith"
+  ],
+  "author": "Abhijith Jinnu",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "abhijith": "./index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "ora": "^9.3.0"
+  }
+}
